@@ -1,0 +1,3 @@
+- Mabye It is a Server Error,You can try ask Hack.Chat's mod.
+- Check Your hackchat.py.
+- Check Your network.
